@@ -3,6 +3,8 @@
 ## Loyiha haqida
 Kredit defolti uchun ML skoring tahlili. O'quv va portfolio loyihasi.
 - Dataset: Kaggle "Give Me Some Credit" — `data/cs-training.csv`
+  (manba: OpenML ID 45577 — Kaggle train qismining nusxasi; o'qish:
+  `pd.read_csv("data/cs-training.csv", index_col=0)`)
 - Target: `SeriousDlqin2yrs` (1 = 2 yil ichida 90+ kun kechikish)
 - Maqsad: foydalanuvchi ML engineering bilimini oshiradi. Tahlil haqiqiy va ishonchli
   bo'lishi, foydalanuvchi har bir qadamni to'liq tushunishi kerak. Ko'rgazma uchun emas,
