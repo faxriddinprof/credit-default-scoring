@@ -15,3 +15,6 @@ venv/
 .DS_Store
 .vscode/
 .idea/
+
+# O'qitilgan modellar (notebook'dan qayta yaratiladi)
+models/

@@ -56,7 +56,9 @@ credit-default-scoring/
 ├── README.md            # 5-bosqichda
 ├── requirements.txt
 ├── .gitignore
-├── data/                # cs-training.csv (git'ga kirmaydi)
+├── data/                # cs-training.csv, train.csv, test.csv (git'ga kirmaydi)
+├── src/features.py      # CreditCleaner: fit faqat train'da (CV ichida ham)
+├── models/              # 03 da saqlangan *.joblib pipeline'lar (git'ga kirmaydi)
 ├── notebooks/           # 01..04 notebook'lar
 └── figures/             # saqlangan grafiklar
 ```
